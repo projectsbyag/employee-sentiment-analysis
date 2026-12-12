@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+transformers
+torch
+scipy
+python-docx
+jupyter
+ipykernel
+nbconvert
