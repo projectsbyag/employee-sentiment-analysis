@@ -1,0 +1,11 @@
+from,cumulative_score,avg_monthly_score,total_negative,total_positive,active_months
+johnny.palmer@enron.com,49,2.0416666666666665,10,59,24
+lydia.delgado@enron.com,49,2.0416666666666665,12,61,24
+sally.beck@enron.com,46,1.9166666666666667,12,58,24
+bobette.riner@ipgdirect.com,44,1.8333333333333333,11,55,24
+eric.bass@enron.com,42,1.75,5,47,24
+patti.thompson@enron.com,31,1.2916666666666667,9,40,24
+don.baughman@enron.com,26,1.0833333333333333,5,31,24
+john.arnold@enron.com,23,0.9583333333333334,13,36,24
+kayne.coulter@enron.com,22,0.9166666666666666,10,32,24
+rhonda.denton@enron.com,17,0.7083333333333334,10,27,24
